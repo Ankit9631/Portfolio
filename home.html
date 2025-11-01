@@ -1,0 +1,118 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+   <header>
+    <div class="logo">Portfolio</div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skill.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="work.html">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+ 
+     <!-- Home Section -->
+<section id="home" class="section home-section">
+  <div class="content">
+    <h2>Hi There,</h2>
+    <h1>I'm <span>Ankit Kumar Gupta</span></h1>
+    <p>I Am a <span class="typing-text"></span></p> <!-- typing effect here -->
+    <a href="#about" class="btn">About Me</a>
+
+    <div class="socials">
+      <i class="ri-linkedin-box-fill"></i>
+      <i class="ri-github-fill"></i>
+      <i class="ri-twitter-fill"></i>
+      <i class="ri-instagram-line"></i>
+      <i class="ri-telegram-2-fill"></i>
+    </div>
+  </div>
+  <div class="image">
+    <img src="Screenshot 2025-10-31 162648.png" alt="Profile Image">
+  </div>
+</section>
+
+<!-- Typed.js library for typing animation -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+  // Typing animation
+  var typed = new Typed(".typing-text", {
+    strings: ["Front-End Development", "Web Design", "Python Developer"],
+    typeSpeed: 60,
+    backSpeed: 10,
+    backDelay: 100,
+    loop: true
+  });
+
+  // Background movement effect
+  const section = document.querySelector('.home-section');
+  document.addEventListener('mousemove', (e) => {
+    const moveX = (e.pageX * -1) / 2000;
+    const moveY = (e.pageY * -1) / 20;
+    section.style.backgroundPosition = `${moveX}px ${moveY}px`;
+  });
+</script>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box about">
+      <h3>Ankit’s Portfolio</h3>
+      <p>
+        Thank you for visiting my personal portfolio website.  
+        Connect with me to collaborate on exciting projects 🚀
+      </p>
+      <p class="quote">"Keep Learning, Keep Growing"</p>
+    </div>
+
+    <div class="footer-box links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html"><i class ="fas fa-angle-right"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-angle-right"></i> About</a></li>
+        <li><a href="skill.html"><i class="fas fa-angle-right"></i> Skills</a></li>
+        <li><a href="education.html"><i class="fas fa-angle-right"></i> Education</a></li>
+        <li><a href="work.html"><i class="fas fa-angle-right"></i> Work</a></li>
+        <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box contact">
+      <h3>Contact Info</h3>
+      <p><i class="fas fa-phone"></i> +91 8797354305</p>
+      <p><i class="fas fa-envelope"></i>akgupta8797.26@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Bhopal, India</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>Designed With ❤️ By <span>Ankit Gupta</span> | © 2025 All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
